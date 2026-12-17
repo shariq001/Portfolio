@@ -62,7 +62,7 @@ My long-term goal is to work directly with customers, understand their operation
 </td>
 <td width="35%">
 
-<img src="docs/mobile.png" width="100%" alt="Mobile portfolio experience"/>
+<img src="docs/mobile-readme.png" width="100%" alt="Mobile portfolio experience"/>
 
 </td>
 </tr>
