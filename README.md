@@ -1,51 +1,153 @@
-# Muhammad Shariq’s portfolio
+<div align="center">
 
-The Next.js App Router renders a single page at `/`. Use Node.js 24 and npm. Keep the reference HTML at the repository root, outside `public`.
+<a href="https://muhammad---shariq.vercel.app/">
+  <img src="public/portfolio-preview.png" width="100%" alt="Muhammad Shariq — Full-Stack Developer and AI Automation"/>
+</a>
 
-## Local development
+<br/>
+<br/>
 
-```sh
-npm ci
-npm run dev
+[![Portfolio](https://img.shields.io/badge/Live_Portfolio-0B1223?style=for-the-badge&logo=vercel&logoColor=60F4DF)](https://muhammad---shariq.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shariq001)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad---shariq)
+[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/s/Q7ZKKVw)
+[![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01d1e47120d0918186?mp_source=share)
+
+### Full-Stack Developer · AI Automation · AI Agents
+
+Building intelligent applications and automating everyday workflows.
+
+**🇵🇰 Pakistan · 🟢 Available for remote opportunities**
+
+[Explore Portfolio](https://muhammad---shariq.vercel.app/) ·
+[View Résumé](public/Muhammad_Shariq.pdf) ·
+[Get in Touch](https://muhammad---shariq.vercel.app/#contact)
+
+</div>
+
+---
+
+## 👋 About Me
+
+I'm **Muhammad Shariq**, a full-stack developer working at the intersection of web engineering and artificial intelligence.
+
+I build Next.js applications, Python agents, custom MCP servers and automated workflows that turn repetitive tasks into systems people can rely on.
+
+Currently, I'm working as an **AI Automation Intern at Israin Solutions** and training in Forward Deployed Engineering through the GIAIC program.
+
+My long-term goal is to work directly with customers, understand their operational challenges and build software that solves them.
+
+---
+
+## ✨ Portfolio Experience
+
+<table>
+<tr>
+<td width="65%">
+
+### Designed to showcase the engineering behind my work
+
+- Interactive Canvas 2D architecture
+- Nine project case studies
+- Animated workflow visualizations
+- Custom MCP server illustration
+- Professional experience timeline
+- Interactive résumé preview
+- Dark and light themes
+- Responsive layouts from 320px
+- Accessible motion controls
+- Integrated contact form
+- SEO and Open Graph metadata
+
+</td>
+<td width="35%">
+
+<img src="docs/mobile.png" width="100%" alt="Mobile portfolio experience"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Selected Projects
+
+<img src="docs/projects.png" width="100%" alt="Selected engineering projects"/>
+
+### AI Agents & Automation
+
+| Project | Engineering focus |
+|---|---|
+| [Career Vixa](https://career-vixa.vercel.app/) | AI-powered article generation, topic checks and scheduled publishing |
+| [AI Daily Briefing](https://shariq001.github.io/AI-Daily-Briefing-Notion/) | Automated research, source verification and nightly Notion publishing |
+
+### Full-Stack & Web Development
+
+| Project | Engineering focus |
+|---|---|
+| [TradeConnect](https://business-platform-ashy.vercel.app/) | Service agreements, contracts and invoice approvals |
+| [PopArt Agency](https://popart.agency/ro/) | Multilingual video production agency website |
+| [AxiomFlow](https://high-end-ui-website.vercel.app/) | Frontend animation and interactive visual storytelling |
+| [Résumé Builder](https://resume---builder.vercel.app/) | Authentication, résumé formatting and document downloads |
+
+### Academic Engineering Projects
+
+| Project | Engineering focus |
+|---|---|
+| [Wise Case Study](https://mushariq01.github.io/SEM3-DBMS-LAB-MID-PROJECT/) | Team-built academic simulation of multi-currency transactions |
+| [DevVault](https://mushariq01.github.io/SEM3-DBMS-LAB-FINAL-PROJECT/) | Team-built digital storefront with temporary download tokens |
+| [Smart Parking](https://mushariq01.github.io/SEM3-DS-LAB-CCP/) | Team-built parking simulator using queues, stacks and linked lists |
+
+---
+
+## 🤖 Custom MCP Servers & AI Agents
+
+<img src="docs/mcp.png" width="100%" alt="Custom MCP server architecture"/>
+
+I'm developing custom Model Context Protocol servers that enable AI agents to interact with external tools through structured interfaces.
+
+My current areas of exploration include:
+
+- Custom MCP server development
+- OpenClaw and AI agents
+- Tool selection and execution
+- Context engineering
+- Prompt and harness engineering
+- Agent loops and workflow automation
+
+### Agent communication
+
+```mermaid
+flowchart LR
+    A[User Request] --> B[AI Agent]
+    B --> C[Custom MCP Server]
+    C --> D[Tools & APIs]
+    D --> E[Structured Result]
+    E --> B
+    B --> F[Final Response]
+
+    style A fill:#101C34,stroke:#60BAFF,color:#ffffff
+    style B fill:#0C1321,stroke:#60F4DF,color:#60F4DF
+    style C fill:#181535,stroke:#A48AFF,color:#ffffff
+    style D fill:#0C1321,stroke:#60BAFF,color:#ffffff
+    style E fill:#181535,stroke:#A48AFF,color:#ffffff
+    style F fill:#10352F,stroke:#60F4DF,color:#60F4DF
 ```
 
-Open [localhost:3000](http://localhost:3000). Stop the development server before using the same port for production.
+---
 
-## Production checks
+## 🛠️ Technical Expertise
 
-```sh
-npm run lint
-npm run typecheck
-npm run build
-npm start
-```
+### Languages & Frameworks
 
-In another terminal, install the browser test dependencies and test the running production build with either contact mode. Playwright intercepts form submissions before they reach Formspree.
+![Skills](https://skillicons.dev/icons?i=nextjs,react,ts,js,python,java,html,css,tailwind&theme=dark)
 
-```sh
-python -m pip install playwright pillow
-python -m playwright install chromium webkit
-npm test
-python tests/motion.py
-python tests/review.py
-python tests/highlights.py
-```
+### Databases & Developer Tools
 
-Set `PORTFOLIO_URL` to test another local port. The browser suite checks Chromium and uses WebKit when installed. Motion tests measure canvas activity, pointer listeners, layout shift and zoom. Run `python tests/review.py` for the current design in `comparisons/revised/`. Earlier comparisons document the original conversion. The revised portfolio intentionally changes work, experience, education, career goals and contact.
+![Tools](https://skillicons.dev/icons?i=postgres,mysql,git,github,githubactions,vercel,vscode&theme=dark)
 
-## Editing
+### AI & Automation
 
-- Edit section copy in `src/app/page.tsx`, experience, education and the animated goal in `src/components/Career.tsx`, profiles and icons in `src/components/Shared.tsx`, and project and toolkit records in `src/content/`.
-- Both palettes, typography, animation timing and breakpoints live in `src/app/globals.css`, `src/app/portfolio.css` and `src/app/highlights.css`. Local fonts and their licenses are in `public/fonts/`.
-- Edit processor geometry, colors and particles in `src/lib/scene.ts`. The canvas lifecycle, density cap, pointer easing and frame timing live in `src/components/Architecture.tsx`.
-- The downloadable `public/Muhammad_Shariq.pdf` is a byte-for-byte copy of `Muhammad Shariq Resume Updated.pdf`. It includes direct contact details. Update both copies together and keep the highlights in `src/components/Resume.tsx` in sync.
-
-## Contact
-
-Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_FORMSPREE_ENDPOINT` to your public HTTPS Formspree URL in the format `https://formspree.io/f/{formId}`. Restart development or rebuild and restart production. The value is public in the browser bundle. Empty or invalid values leave the form in local preview mode.
-
-The configured local endpoint lives in the ignored `.env.local` file. Set the same environment variable in the hosting project before a future approved build. The tests exercise preview mode with an empty endpoint or mock successful, rejected and failed requests when enabled. Set `EXPECTED_ENDPOINT` to assert the exact request destination.
-
-## Search and social previews
-
-Edit the canonical domain and profile in `src/lib/site.ts`. The layout includes Open Graph, Twitter metadata and ProfilePage JSON-LD. Next.js serves the sitemap, robots file and SVG tab icon from `src/app/`. After changing the hero or logo, run `python tests/preview.py` against the local app to refresh the 1200 × 630 sharing image and Apple touch icon, then rebuild.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_Servers-181535?style=for-the-badge)
+![OpenClaw](https://img.shields.io/badge/OpenClaw-0C1321?style=for-the-badge)
