@@ -1,0 +1,136 @@
+.showcase {
+  display: grid;
+  grid-template-columns: 46% minmax(0, 1fr);
+  align-items: center;
+  margin-top: 36px;
+  background:
+    linear-gradient(120deg, var(--fade), transparent 55%), var(--card);
+}
+.copy {
+  padding: clamp(24px, 3.2vw, 48px);
+}
+.copy h3 {
+  font-size: clamp(27px, 2.55vw, 40px);
+}
+.copy p {
+  margin: 16px 0 22px;
+  font-size: 15px;
+}
+.diagram {
+  margin: 14px;
+  padding: 3% 5% 6%;
+  border-radius: 14px;
+  color: #e6eeff;
+  background:
+    radial-gradient(circle, #96baff22 0.8px, transparent 1px) 0 0/19px 19px,
+    radial-gradient(ellipse at 50% 55%, #112854, transparent 75%),
+    #070e20;
+}
+.diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.labels {
+  display: grid;
+  grid-template-columns: 22% 56% 22%;
+  text-align: center;
+  font: clamp(11px, 1vw, 15px) Mono;
+}
+.labels span:first-child {
+  color: #60f4df;
+}
+.labels span:last-child {
+  color: #c8afff;
+}
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  font: 13px Mono;
+}
+.key span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.key span:before {
+  content: "";
+  width: 24px;
+  height: 2px;
+  background: var(--a);
+}
+.key span + span:before {
+  background: var(--c);
+}
+.packet {
+  animation: transmit 4s ease-in-out infinite;
+  stroke-dashoffset: -9;
+  filter: drop-shadow(0 0 4px currentColor);
+}
+
+.tower {
+  animation: lift 5s ease-in-out infinite;
+}
+.led {
+  animation: blink 2s ease-in-out infinite;
+}
+@keyframes transmit {
+  0% {
+    stroke-dashoffset: 4;
+    opacity: 0;
+  }
+  5%,
+  43% {
+    opacity: 1;
+  }
+  48%,
+  100% {
+    stroke-dashoffset: -100;
+    opacity: 0;
+  }
+}
+@keyframes lift {
+  50% {
+    transform: translateY(-6px);
+  }
+}
+@keyframes blink {
+  50% {
+    opacity: 0.3;
+  }
+}
+@media (max-width: 910px) {
+  .showcase {
+    grid-template-columns: 1fr 1fr;
+  }
+  .diagram {
+    margin: 8px;
+    padding: 6% 3% 9%;
+  }
+}
+@media (max-width: 740px) {
+  .showcase {
+    display: block;
+    margin-top: 28px;
+  }
+  .copy {
+    padding: 23px;
+  }
+  .diagram {
+    margin: 0 12px 12px;
+    padding: 1% 3% 7%;
+  }
+}
+@media (max-width: 389px) {
+  .copy {
+    padding: 18px;
+  }
+  .labels {
+    font-size: 10px;
+  }
+  .key {
+    gap: 18px;
+    font-size: 12px;
+  }
+}
